@@ -1,0 +1,30 @@
+.erro-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.erro-titulo {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #cc0000;
+}
+
+.erro-mensagem {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.erro-sugestao {
+  font-size: 1rem;
+  color: #333;
+}
+
+code {
+  background-color: #f0f0f0;
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-family: monospace;
+}
